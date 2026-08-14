@@ -1,17 +1,21 @@
 <div align="center">
-# 🚀 Unfairmario
-### *High-Performance Autonomous Intelligence & Modular HTML Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-HTML-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Unfairmario&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Unfairmario Header Banner" />
+
+  <h1>🚀 Unfairmario</h1>
+  <p><em>High-Performance Autonomous Intelligence & Modular HTML Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-HTML-e34c26?style=for-the-badge" alt="Language: HTML" /></a>
+    <a href="https://github.com/hsinidev/unfairmario"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Unfairmario** is an enterprise-grade artificial intelligence solution engineered for low-latency reasoning, deterministic workflow automation, and high-accuracy data orchestration. Built with modern **HTML** and **HTML**, it delivers modular architecture and seamless developer ergonomics.
@@ -24,118 +28,13 @@
 - **Developer-First APIs**: Type-safe interfaces with comprehensive observability.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `HTML`
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Unfairmario - Play Online for Free
-
-## Overview
-Play Unfairmario online for free. Unblocked and available on all devices. Experience the best Unfairmario gameplay now!
-
-### Game Details & Guide
-Unfairmario
-
-
-
-What is it?
-
-
-Unfairmario is a browser-based puzzle game developed by Fuzion Games. The game takes place in the Mushroom Kingdom, where players control Mario as he navigates through various levels to rescue Princess Peach from the clutches of Bowser.
-
-
-
-How to Play
-
-
-To play Unfairmario, you will need a web browser with JavaScript enabled. Click on any link within the game to initiate gameplay. The game consists of various levels, each featuring different obstacles and challenges for Mario to overcome.
-
-
-
-Controls and Objective
-
-
-Mario's objective is to collect power-ups and coins while avoiding enemies like Goombas and Koopa Troopas. The controls are straightforward: use the mouse or arrow keys to navigate Mario through the levels, and click on power-ups or collect coins to progress.
-
-
-
-Tips and Tricks for Success
-
-
-To succeed in Unfairmario, focus on collecting as many power-ups as possible. Some key items include mushrooms, fire flowers, and stars, which grant temporary invincibility, increased speed, or enhanced abilities. Use these items strategically to overcome obstacles and defeat enemies.
-
-
-
-Common Challenges and Strategies
-
-
-A common challenge in Unfairmario is navigating through tight spaces or avoiding falling blocks. Practice Mario's movements and timing to overcome these obstacles. Additionally, keep an eye out for hidden power-ups or coins that can give you a significant advantage over the game.
-
-
-
-Why You Should Play It
-
-
-Unfairmario offers several reasons to play: it is a fun and challenging browser-based puzzle game that requires skill and strategy. The game's colorful graphics and catchy music make it an enjoyable experience, and its replay value is high due to the numerous levels and secret areas.
-
-
-
-Gameplay Mechanics
-
-
-
-The gameplay mechanics in Unfairmario are as follows:
-
-
-
-
-Mario can jump, run, and slide through the levels using the arrow keys or mouse clicks.
-
-
-Power-ups like mushrooms and fire flowers can be collected to grant temporary advantages.
-
-
-Coins can be collected to add up towards unlocking secret areas and achievements.
-
-
-
-
-
-Browser Requirements
-
-
-
-To play Unfairmario, you will need a web browser that supports JavaScript. Modern browsers like Google Chrome, Mozilla Firefox, and Microsoft Edge meet these requirements.
-
-
-
-Conclusion
-
-
-
-Unfairmario is a fun and challenging browser-based puzzle game that offers hours of entertainment for players of all ages. With its colorful graphics, catchy music, and addictive gameplay mechanics, it is an excellent choice for anyone looking to try something new and exciting online.
-
-## Technical Specifications
-- **Technology**: Flash (Emulated by Ruffle)
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
